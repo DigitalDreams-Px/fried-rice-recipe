@@ -1,5 +1,7 @@
 // Crispy-Crust Fried Rice — writes one complete recipe to /output/entry.txt.
 // Stdlib only. Run with: node main.ts
+// The crust step (step 3) is what sets this apart from plain fried rice.
+// Cold day-old rice is essential: it fries instead of steaming.
 import { mkdirSync, writeFileSync } from "node:fs";
 
 const recipe = `CRISPY-CRUST FRIED RICE (serves 2, 15 min)
